@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,7 +32,7 @@
     <h1>Tharaka Dayanjana</h1>
     <p class="role">Senior Software Engineer</p>
     <p class="lead">I design, build and lead the delivery of mobile and web applications, from trading platforms to the everyday systems companies depend on.</p>
-    <p class="actions"><a class="btn" href="#contact">Get in touch</a><a class="more" href="#projects">View my projects</a></p>
+    <p class="actions"><a class="btn" href="#contact">Get in touch</a><a class="btn line" href="#projects">View my projects</a></p>
   </div>
   <img src="assets/tharaka.jpg" width="552" height="736" alt="Tharaka Dayanjana in a dark blazer">
 </section>
@@ -141,6 +141,7 @@
     <img src="assets/pinky-pouch.jpg" width="1200" height="750" loading="lazy" alt="Home page of the Pinky Pouch online shop">
     <div><h3>Pinky Pouch</h3><p class="firm">Online perfume and gift shop, 2026</p><p>An online shop for perfumes, gift packs and children's items, delivered across Sri Lanka.</p><p>Customers order through WhatsApp. Each product opens a chat with its name, price and delivery details already written, so there is no account or checkout to learn.</p><ul><li>More than 35 perfume packs in eight categories, plus gift sets</li><li>Expandable fragrance notes and pack contents</li><li>Light and dark themes</li><li>Structured data and page details for search engines</li></ul><p class="stack">HTML, CSS, JavaScript</p><a href="https://pinkypouch.com/">Visit pinkypouch.com</a></div>
   </article>
+  <article class="job"><div><h3>Retail POS system</h3><p class="for">Point of sale for a grocery and retail shop</p></div><div><p>A desktop system that runs the shop's counter. Staff ring up each sale and print the receipt, and the same system keeps track of what is left on the shelves.</p><p>Because sales and stock are recorded together, the owner can see how the shop is doing from the reports, without adding up paper bills.</p><ul><li>Billing at the counter with printed receipts</li><li>Product list and prices</li><li>Stock levels updated as items sell</li><li>Sales reports for the owner</li></ul><p class="stack">Java desktop application</p></div></article>
   <article class="job"><div><h3>TradeHelper</h3><p class="for">My own product, 2025</p></div><div><p>Free calculators for traders, made to answer the questions that come up before placing a trade: how large the position should be, what a pip is worth and how much is at risk.</p><ul><li>Position size and risk/reward</li><li>Profit and loss</li><li>Pip value and margin</li><li>Currency converter</li><li>Market session times</li><li>Short guides to trading basics</li></ul><p class="stack">React, Next.js, TypeScript, Tailwind CSS</p></div></article>
 
   <h3 class="sub">What I can build for you</h3>
@@ -180,13 +181,14 @@
     <label for="topic">Subject</label>
     <select id="topic" name="subject"><option>Job opportunity</option><option>POS system</option><option>Learning management system</option><option>Company website</option><option>Custom app</option><option selected>Something else</option></select>
     <label for="msg">Message</label><textarea id="msg" name="message" rows="5" required></textarea>
-    <div class="send"><button class="btn" value="whatsapp">Send on WhatsApp</button><button class="btn line" value="email">Send by email</button></div>
+    <div class="send"><a class="btn" id="wa" href="https://wa.me/94789494463" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn line" id="mail" href="mailto:tharakadk96@gmail.com">Send by email</a></div>
+    <p class="other" id="other" hidden>Not using Gmail? <a id="app" href="mailto:tharakadk96@gmail.com">Open your email app</a></p>
     <p id="status" role="status"></p>
   </form>
 </div></section>
 </main>
 
 <footer><div class="wrap"><span>© <span id="year">2026</span> Tharaka Dayanjana</span><a href="#main">Back to top</a></div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>

@@ -18,7 +18,7 @@ header a{text-decoration:none;display:inline-flex;align-items:center;min-height:
 .hero{display:grid;grid-template-columns:1fr minmax(0,43vw);align-items:stretch;background:var(--tint)}.intro{align-self:center;padding:clamp(40px,5vw,80px) clamp(28px,5vw,80px) clamp(40px,5vw,80px) max(20px,5vw,calc((100vw - 1160px)/2))}
 .role{font-size:clamp(20px,1.9vw,25px);color:var(--gold);font-weight:500;margin-top:22px}.lead{font-size:clamp(18px,1.5vw,20px);color:var(--soft);max-width:33em;margin-top:14px}
 .hero img{width:100%;height:clamp(520px,calc(100vh - 65px),800px);object-fit:cover;object-position:50% 12%}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 30px;margin-top:34px}.more{min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+.actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;max-width:400px;margin-top:34px}.actions .btn{padding:0 16px}
 
 
 .cols{display:grid;grid-template-columns:1.5fr 1fr;gap:40px clamp(40px,8vw,120px);margin-top:36px}.text p+p{margin-top:20px}.text p:not(.big){color:var(--soft)}
@@ -45,7 +45,7 @@ form{display:grid;gap:4px}label{font-size:15px;font-weight:500}form input,form s
 footer{border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:8px;font-size:15px}footer .wrap>*{display:flex;align-items:center;min-height:44px;gap:4px}
 
 .reach{margin-top:30px}.reach div{padding:16px 0;border-top:1px solid var(--line)}.reach dt{color:var(--soft);font-size:15px}.reach dd{font-size:18px}
-form{background:var(--tint);border:1px solid var(--line);border-radius:4px;padding:clamp(20px,3vw,40px)}form h3{font-size:30px;margin-bottom:18px}form input,form select,textarea{background:var(--bg)}.send{display:grid;grid-template-columns:1fr 1fr;gap:12px}.send .btn{padding:0 14px}.btn.line{background:none;border:1px solid var(--gold);color:var(--gold)}.btn.line:hover{background:var(--gold);color:var(--bg)}@media(max-width:420px){.send{grid-template-columns:1fr}}
+form{background:var(--tint);border:1px solid var(--line);border-radius:4px;padding:clamp(20px,3vw,40px)}form h3{font-size:30px;margin-bottom:18px}form input,form select,textarea{background:var(--bg)}.other{margin-top:14px;font-size:15px;color:var(--soft)}.other a{display:inline-block;padding:10px 0;color:var(--gold)}.send .btn{white-space:nowrap}.send{display:grid;grid-template-columns:1fr 1fr;gap:12px}.send .btn{padding:0 14px}.btn.line{background:none;border:1px solid var(--gold);color:var(--gold)}.btn.line:hover{background:var(--gold);color:var(--bg)}@media(max-width:420px){.send{grid-template-columns:1fr}}
 nav .cta{padding:0 18px;border:1px solid var(--gold);border-radius:3px;color:var(--gold)}nav .cta:hover{background:var(--gold);color:var(--bg);text-decoration:none}
 @media(max-width:760px){nav .cta{padding:0;border:0}nav .cta:hover{background:none;color:var(--gold)}}
 
