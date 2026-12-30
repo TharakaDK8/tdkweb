@@ -54,3 +54,4 @@ nav .cta{padding:0 18px;border:1px solid var(--gold);border-radius:3px;color:var
 @media(max-width:600px){.hero,.four,.steps,.early li{grid-template-columns:1fr}.case ul{grid-template-columns:1fr}.hero img{order:-1;width:190px;margin:32px 20px 0}.intro{padding-top:26px}.four,.three,.steps{gap:34px}#freelance .job ul{grid-template-columns:1fr}.early span{order:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:22px}.shot .go .btn{color:var(--bg);min-height:52px;padding:0 24px;font-weight:600}
+[tabindex="-1"]:focus{outline:none}

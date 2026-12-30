@@ -32,5 +32,22 @@ $('form').addEventListener('submit', e => { e.preventDefault(); $('wa').click();
 
 // Links in the freelance section preselect the subject
 document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => { $('topic').value = a.dataset.topic; update(); }));
+// Menu links scroll to their section without adding #section to the address
+const cleanUrl = () => history.replaceState(null, '', location.pathname + location.search);
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  const target = $(link.hash.slice(1));
+  if (!target && !['', '#top'].includes(link.hash)) return;
+  e.preventDefault();
+  if (target) {
+    if (!target.hasAttribute('tabindex')) target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView();
+  } else scrollTo(0, 0);
+  if (location.hash) cleanUrl();
+});
+// Shared links such as /#contact still open at that section, then tidy up
+if (location.hash) addEventListener('load', () => setTimeout(cleanUrl, 300));
 $('year').textContent = new Date().getFullYear();
 }
