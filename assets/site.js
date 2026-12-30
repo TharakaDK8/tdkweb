@@ -1,6 +1,6 @@
 {
 const $ = id => document.getElementById(id);
-const EMAIL = 'tharakadk96@gmail.com';
+const EMAIL = 'contact@tharakadk.com';
 const WHATSAPP = '94789494463';
 const desktop = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
