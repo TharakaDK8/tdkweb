@@ -171,18 +171,16 @@
 
 <section id="contact" class="dark"><div class="wrap sec">
   <div><h2>Get in touch</h2>
-    <p>For a role, a project or a question, send me a message with the form or write to me directly.</p>
-    <dl class="reach"><div><dt>Email</dt><dd><a class="mail" href="mailto:tharakadk96@gmail.com">tharakadk96@gmail.com</a></dd></div><div><dt>Location</dt><dd>Kandana, Sri Lanka</dd></div></dl>
+    <p>For a role, a project or a question, send me a message on WhatsApp or by email.</p>
+    <dl class="reach"><div><dt>Email</dt><dd><a class="mail" href="mailto:tharakadk96@gmail.com">tharakadk96@gmail.com</a></dd></div><div><dt>WhatsApp</dt><dd><a class="mail" href="https://wa.me/94789494463">+94 78 949 4463</a></dd></div><div><dt>Location</dt><dd>Kandana, Sri Lanka</dd></div></dl>
     <p class="links"><a href="https://www.linkedin.com/in/tharakadk">LinkedIn</a><a href="https://github.com/TharakaDK8">GitHub</a><a href="https://stackoverflow.com/users/10120299/tharaka-dayanjana">Stack Overflow</a><a href="https://blog.tharakadk.com">Blog</a></p></div>
-  <form id="form" action="https://formspree.io/f/xjvpadeo" method="POST">
+  <form id="form" action="mailto:tharakadk96@gmail.com" method="POST" enctype="text/plain">
     <h3>Send me a message</h3>
     <label for="who">Name</label><input id="who" name="name" autocomplete="name" required>
-    <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
     <label for="topic">Subject</label>
     <select id="topic" name="subject"><option>Job opportunity</option><option>POS system</option><option>Learning management system</option><option>Company website</option><option>Custom app</option><option selected>Something else</option></select>
     <label for="msg">Message</label><textarea id="msg" name="message" rows="5" required></textarea>
-    <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn" id="send">Send message</button>
+    <div class="send"><button class="btn" value="whatsapp">Send on WhatsApp</button><button class="btn line" value="email">Send by email</button></div>
     <p id="status" role="status"></p>
   </form>
 </div></section>

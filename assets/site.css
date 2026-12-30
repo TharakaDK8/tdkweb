@@ -45,7 +45,7 @@ form{display:grid;gap:4px}label{font-size:15px;font-weight:500}form input,form s
 footer{border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:8px;font-size:15px}footer .wrap>*{display:flex;align-items:center;min-height:44px;gap:4px}
 
 .reach{margin-top:30px}.reach div{padding:16px 0;border-top:1px solid var(--line)}.reach dt{color:var(--soft);font-size:15px}.reach dd{font-size:18px}
-form{background:var(--tint);border:1px solid var(--line);border-radius:4px;padding:clamp(20px,3vw,40px)}form h3{font-size:30px;margin-bottom:18px}form input,form select,textarea{background:var(--bg)}form .trap{position:absolute;left:-9999px;width:1px;height:1px;min-height:0}
+form{background:var(--tint);border:1px solid var(--line);border-radius:4px;padding:clamp(20px,3vw,40px)}form h3{font-size:30px;margin-bottom:18px}form input,form select,textarea{background:var(--bg)}.send{display:grid;grid-template-columns:1fr 1fr;gap:12px}.send .btn{padding:0 14px}.btn.line{background:none;border:1px solid var(--gold);color:var(--gold)}.btn.line:hover{background:var(--gold);color:var(--bg)}@media(max-width:420px){.send{grid-template-columns:1fr}}
 nav .cta{padding:0 18px;border:1px solid var(--gold);border-radius:3px;color:var(--gold)}nav .cta:hover{background:var(--gold);color:var(--bg);text-decoration:none}
 @media(max-width:760px){nav .cta{padding:0;border:0}nav .cta:hover{background:none;color:var(--gold)}}
 
